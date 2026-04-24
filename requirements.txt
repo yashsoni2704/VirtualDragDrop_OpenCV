@@ -1,0 +1,5 @@
+# MediaPipe 0.10+ uses the Tasks API (HandLandmarker). cvzone's HandTrackingModule
+# is incompatible with that stack — this project uses MediaPipe Tasks directly.
+mediapipe>=0.10.0
+numpy>=1.24.0
+
